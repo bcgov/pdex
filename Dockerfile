@@ -4,7 +4,7 @@ FROM node:${NODE_VERSION}-alpine AS node
 FROM alpine:latest
 ARG TZ=America/Vancouver
 ARG DEVENV=build
-ARG PHP_VERSION=8.3.36
+ARG PHP_VERSION=8.3.37
 
 WORKDIR /var/www/html
 
